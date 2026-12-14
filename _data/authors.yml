@@ -1,0 +1,3 @@
+# Byline data: posts set author: <id> or authors: [ids].
+mina: {name: Mina Cho, page: /authors/mina/, bio: "Covers the city and its services."}
+sam: {name: Sam Okafor, page: /authors/sam/, bio: "Covers energy, technology and travel."}

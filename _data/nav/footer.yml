@@ -1,0 +1,14 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Sections
+    items:
+      - {title: City, url: /city/}
+      - {title: Energy, url: /energy/}
+      - {title: Technology, url: /technology/}
+      - {title: Travel, url: /travel/}
+  - title: Newsroom
+    items:
+      - {title: Mina Cho, url: /authors/mina/}
+      - {title: Sam Okafor, url: /authors/sam/}
+      - {title: Feed, url: /feed.xml}
+copyright: © Example Daily

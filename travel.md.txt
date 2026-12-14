@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: travel.md
+permalink: /travel/index.md
+---

@@ -1,0 +1,5 @@
+- {title: Front page, url: /}
+- {title: City, url: /city/}
+- {title: Energy, url: /energy/}
+- {title: Technology, url: /technology/}
+- {title: Travel, url: /travel/}

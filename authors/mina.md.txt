@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: mina.md
+permalink: /authors/mina/index.md
+---
