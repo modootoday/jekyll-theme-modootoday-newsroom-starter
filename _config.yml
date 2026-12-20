@@ -13,6 +13,9 @@ modootoday:
   preset: editorial
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # Allow search engines and Discover surfaces to show full-size image previews.
+  robots:
+    image_preview: large
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
   - {scope: {path: "", type: posts}, values: {layout: news-article}}
