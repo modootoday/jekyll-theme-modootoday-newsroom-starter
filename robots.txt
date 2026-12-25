@@ -1,0 +1,5 @@
+---
+layout: robots
+permalink: /robots.txt
+license: /rsl.xml
+---
