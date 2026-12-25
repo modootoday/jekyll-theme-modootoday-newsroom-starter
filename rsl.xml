@@ -1,0 +1,8 @@
+---
+layout: rsl
+permalink: /rsl.xml
+contents: /
+permits: [search]
+prohibits: [ai-train]
+payment: attribution
+---
