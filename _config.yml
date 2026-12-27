@@ -7,12 +7,21 @@ markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
+include: [.well-known]
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: editorial
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  csp: strict
+  schema: {strict: true}
+  og_image: {path: /assets/images/og.webp, alt: "Example Newsroom — Local reporting and briefs", width: 1200, height: 630}
+  search: {palette: true}
+  print: true
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
   # Allow search engines and Discover surfaces to show full-size image previews.
   robots:
     image_preview: large
