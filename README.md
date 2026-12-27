@@ -34,13 +34,13 @@ bundle exec jekyll serve
 | Feature | Setting |
 |---|---|
 | `preset` | `editorial` |
-| `csp` | `default` |
-| `schema.strict` | `off` |
+| `csp` | `strict` |
+| `schema.strict` | `on` |
 | `search` | `builtin` |
 | `pwa` | `off` |
-| `print` | `off` |
+| `print` | `on` |
 | `feeds` | `auto` |
-| `.well-known` | `off` |
+| `.well-known` | `included` |
 | `languages` | `en` |
 
 ## 5-minute launch checklist
